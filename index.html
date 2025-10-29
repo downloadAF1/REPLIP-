@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Replip Technologies | Innovación y Excelencia para la UTEC</title>
+  <style>
+    /* ===== ESTILO GLOBAL ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #00296b, #00509d, #00b4d8, #90e0ef);
+      background-attachment: fixed;
+      background-size: 400% 400%;
+      color: #ffffff;
+      animation: gradientShift 18s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      position: relative;
+    }
+
+    /* ESPACIO PARA EL LOGO */
+    header img {
+      width: 150px;
+      position: absolute;
+      top: 25px;
+      left: 40px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      color: #caf0f8;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #ade8f4;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 35px;
+      padding: 15px;
+      background: rgba(0, 47, 108, 0.6);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #caf0f8;
+      font-weight: 600;
+      transition: all 0.3s;
+      font-size: 17px;
+    }
+
+    nav a:hover {
+      color: #90e0ef;
+      text-shadow: 0 0 8px #00b4d8;
+    }
+
+    section {
+      padding: 80px 15%;
+      text-align: justify;
+      min-height: 90vh;
+      backdrop-filter: blur(4px);
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 30px;
+      color: #caf0f8;
+      text-shadow: 0 0 8px #00b4d8;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      color: #edf6f9;
+    }
+
+    .image-space {
+      width: 100%;
+      height: 300px;
+      background: rgba(144, 224, 239, 0.15);
+      border: 2px dashed #90e0ef;
+      margin-top: 30px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #90e0ef;
+      font-style: italic;
+    }
+
+    footer {
+      background: #001d3d;
+      text-align: center;
+      padding: 25px;
+      color: #90e0ef;
+      font-size: 0.95em;
+    }
+
+    /* ANIMACIÓN DE ENTRADA */
+    .fade {
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="imagenes/logo.png" alt="Logo Replip Technologies">
+    <h1>Replip Technologies</h1>
+    <p>Transformando la educación superior con tecnología, seguridad e inteligencia</p>
+  </header>
+
+  <nav>
+    <a href="#introduccion">Inicio</a>
+    <a href="#sistema">Nuestro Sistema Operativo</a>
+    <a href="#hardware">Hardware Recomendado</a>
+    <a href="#ciberseguridad">Ciberseguridad</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="introduccion" class="fade">
+    <h2>Compromiso con la Universidad Tecnológica de El Salvador</h2>
+    <p>
+      Replip Technologies se enorgullece en presentar un ambicioso proyecto diseñado especialmente para la <b>Universidad Tecnológica de El Salvador (UTEC)</b>. 
+      Nuestro objetivo es integrar un ecosistema tecnológico de última generación que transforme la forma en que los estudiantes aprenden, los docentes enseñan y la institución administra sus recursos.
+    </p>
+    <p>
+      A través de una alianza estratégica, buscamos optimizar el entorno educativo mediante soluciones de <b>inteligencia artificial, automatización, seguridad informática y software de alto rendimiento</b>.
+      Con este paso, la UTEC se convertirá en una universidad pionera en educación digital de Centroamérica.
+    </p>
+    <img src="imagenes/imagen1.jpg.jpg" alt="">
+  </section>
+
+  <section id="sistema" class="fade">
+    <h2>Replip OS — El nuevo corazón tecnológico de la UTEC</h2>
+    <p>
+      <b>Replip OS</b> es nuestro sistema operativo exclusivo, desarrollado para instituciones académicas que buscan eficiencia, seguridad y velocidad. Diseñado bajo estándares de calidad internacional, ofrece:
+    </p>
+    <ul>
+      <li>Interfaz inteligente adaptable al usuario.</li>
+      <li>Integración con bases de datos académicas y plataformas de gestión.</li>
+      <li>Protección avanzada contra intrusiones y pérdida de información.</li>
+      <li>Optimización para laboratorios virtuales, simuladores y aulas digitales.</li>
+      <li>Actualizaciones automáticas y administración remota.</li>
+    </ul>
+    <p>
+      Este sistema operativo permitirá que cada laboratorio de la UTEC funcione con <b>eficiencia, fluidez y seguridad</b>, reduciendo los costos de mantenimiento y aumentando la productividad.
+    </p>
+  <img src="imagenes/imagen2.jpg" alt="">
+  </section>
+
+  <section id="hardware" class="fade">
+    <h2>Infraestructura y Hardware de Alto Rendimiento</h2>
+    <p>
+      Para garantizar el máximo desempeño de Replip OS, proporcionamos equipos certificados y configurados con precisión:
+    </p>
+    <ul>
+      <li>Servidores Intel Xeon de última generación con refrigeración líquida.</li>
+      <li>Computadoras de escritorio con procesadores i9 y discos SSD NVMe.</li>
+      <li>Monitores 4K ultra HD para laboratorios de diseño e ingeniería.</li>
+      <li>Red interna de fibra óptica con conectividad gigabit.</li>
+      <li>Sistemas UPS inteligentes y energía respaldada para mantener la operatividad constante.</li>
+    </ul>
+    <p>
+      Además, Replip Technologies ofrece mantenimiento preventivo, gestión remota de fallos y soporte técnico las 24 horas.
+    </p>
+<img src="imagenes/imagen3.jpg" alt=""> 
+ </section>
+
+  <section id="ciberseguridad" class="fade">
+    <h2>Ciberseguridad y Protección de Datos</h2>
+    <p>
+      Entendemos que la seguridad digital es vital. Por eso, implementamos un modelo de <b>ciberdefensa integral</b> que protege tanto los datos académicos como la infraestructura institucional.
+    </p>
+    <ul>
+      <li>Monitoreo continuo de amenazas con IA.</li>
+      <li>Firewalls inteligentes y sistemas de detección de intrusos.</li>
+      <li>Autenticación biométrica y encriptación avanzada.</li>
+      <li>Capacitación para el personal en buenas prácticas de seguridad.</li>
+    </ul>
+    <p>
+      Nuestra meta es construir una UTEC blindada tecnológicamente, donde cada estudiante y docente navegue con confianza y respaldo total.
+    </p>
+<img src="imagenes/imagen4.jpg" alt="">
+</section>
+
+  <section id="beneficios" class="fade">
+    <h2>Beneficios Institucionales</h2>
+    <p>
+      Con Replip Technologies, la UTEC se posicionará como un referente regional en innovación educativa:
+    </p>
+    <ul>
+      <li>Incremento en la eficiencia operativa de todas las áreas académicas.</li>
+      <li>Reducción de costos de mantenimiento y soporte técnico.</li>
+      <li>Modernización de la experiencia estudiantil y docente.</li>
+      <li>Mayor seguridad, conectividad y estabilidad de los sistemas.</li>
+      <li>Alianza tecnológica a largo plazo con una empresa comprometida con el futuro educativo.</li>
+    </ul>
+<img src="imagenes/imagen5.jpg" alt=""> 
+ </section>
+
+  <section id="contacto" class="fade">
+    <h2>Contáctanos</h2>
+    <p>📧 <b>Email:</b> contacto@repliptech.com</p>
+    <p>📞 <b>Teléfono:</b> +503 2255-4477</p>
+    <p>📍 <b>Dirección:</b> Instituto Refugio Sifontes, San Salvador, El Salvador</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Replip Technologies — Innovando la educación junto a la UTEC</p>
+  </footer>
+
+</body>
+</html>
